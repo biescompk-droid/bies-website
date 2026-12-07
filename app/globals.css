@@ -321,3 +321,30 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .chart-bar-col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
 .chart-bar { width: 100%; border-radius: 2px 2px 0 0; }
 .chart-label { font-family: var(--font-mono), monospace; font-size: .68rem; margin-top: 8px; text-align: center; color: var(--ink-soft); }
+
+/* ---------- University of the Punjab programmes (/pu-programs) ---------- */
+.pu-notice { background: var(--white); border: 1px solid var(--paper-line); border-left: 4px solid var(--navy); border-radius: var(--radius); padding: 18px 20px; margin-bottom: 26px; }
+.pu-notice p { margin: 0 0 8px; color: var(--ink); }
+.pu-notice a { color: var(--navy); font-weight: 600; }
+.pu-notice .pu-source { font-size: 0.86rem; color: var(--ink-soft); margin: 0; }
+.pu-tabs { display: grid; gap: 14px; margin-bottom: 18px; }
+.pu-tab-group-label { display: block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--crimson); margin-bottom: 6px; }
+.pu-tab-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.pu-tab { border: 1.5px solid var(--paper-line); background: var(--white); color: var(--navy); padding: 9px 14px; border-radius: 999px; font-weight: 600; font-size: 0.9rem; cursor: pointer; font-family: inherit; }
+.pu-tab:hover { border-color: var(--navy); }
+.pu-tab.active { background: var(--navy); border-color: var(--navy); color: var(--white); }
+.pu-count { display: inline-block; min-width: 24px; padding: 0 6px; margin-left: 4px; border-radius: 10px; background: rgba(27, 31, 82, 0.1); font-size: 0.78rem; text-align: center; }
+.pu-tab.active .pu-count { background: rgba(255, 255, 255, 0.22); }
+.pu-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 8px; }
+.pu-search { flex: 1 1 320px; padding: 11px 14px; border: 1px solid var(--paper-line); border-radius: var(--radius); font-size: 0.95rem; font-family: inherit; background: var(--white); }
+.pu-check { display: flex; align-items: center; gap: 8px; font-size: 0.9rem; color: var(--ink-soft); }
+.pu-summary { font-size: 0.88rem; color: var(--ink-soft); margin: 4px 0 16px; }
+.pu-level-title { font-size: 1.05rem; color: var(--navy); margin: 22px 0 10px; }
+.pu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.pu-faculty { background: var(--white); border: 1px solid var(--paper-line); border-radius: var(--radius); padding: 16px 18px; }
+.pu-faculty h4 { margin: 0 0 10px; font-size: 0.98rem; color: var(--navy); border-bottom: 2px solid var(--crimson); padding-bottom: 6px; }
+.pu-faculty ul { list-style: none; margin: 0; padding: 0; }
+.pu-faculty li { padding: 6px 0; border-bottom: 1px dashed var(--paper-line); font-size: 0.92rem; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.pu-faculty li:last-child { border-bottom: none; }
+.pu-tag { display: inline-block; font-size: 0.7rem; font-weight: 700; padding: 2px 7px; border-radius: 10px; background: var(--paper); color: var(--ink-soft); border: 1px solid var(--paper-line); white-space: nowrap; }
+.pu-tag-bies { background: #e8f4ec; color: #1e6b3a; border-color: #b9dcc5; }

@@ -1,8 +1,8 @@
 import { pageMeta } from '../../lib/seo';
 export const metadata = pageMeta({
-  title: 'Montessori to College Programs in PWD Islamabad | BIES',
+  title: 'Montessori to University Programs in PWD Islamabad | BIES',
   description:
-    'Explore academic programs at Brilliance International Education System (BIES) in Islamabad, from Montessori and Junior School through Secondary School and College.',
+    'Explore academic programs at Brilliance International Education System (BIES) in Islamabad, from Montessori and Junior School through Secondary School, College, and University of the Punjab undergraduate & graduate programs.',
   path: '/programs',
 });
 
@@ -31,6 +31,13 @@ const PATHWAY = [
     blurb:
       '11th & 12th grade under the Federal Board, Islamabad — FA, FSc, ICS & I.Com streams.',
   },
+  {
+    n: '05',
+    name: 'Undergraduate & Graduate (University of the Punjab)',
+    blurb:
+      'As an affiliated college of the University of the Punjab, Lahore — Associate Degree, BS, Master’s, M.Phil/MS and Ph.D programmes.',
+    href: '/pu-programs',
+  },
 ];
 
 export default function ProgramsPage() {
@@ -42,7 +49,7 @@ export default function ProgramsPage() {
             Our Programs
           </span>
 
-          <h1>BIES Academic Programs | Montessori to College</h1>
+          <h1>BIES Academic Programs | Montessori to University</h1>
 
           <p>
             From a child&apos;s very first classroom to their college years —
@@ -61,6 +68,11 @@ export default function ProgramsPage() {
                 <div>
                   <h3>{p.name}</h3>
                   <p>{p.blurb}</p>
+                  {p.href && (
+                    <a href={p.href} style={{ color: 'var(--navy)', fontWeight: 600 }}>
+                      View all University of the Punjab programs →
+                    </a>
+                  )}
                 </div>
               </div>
             ))}

@@ -96,6 +96,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/pu-programs`,
+      lastModified: new Date('2026-12-07'),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/quality-framework`,
       lastModified: LAST_UPDATED,
       changeFrequency: 'monthly',
