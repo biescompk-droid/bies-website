@@ -5,6 +5,7 @@ const NAV = [
   { href: '/', label: 'Home' },
   { href: '/about', label: 'About' },
   { href: '/programs', label: 'Academic Programs' },
+  { href: '/pu-programs', label: 'University Programs' },
   { href: '/faculty', label: 'Our Faculty' },
   { href: '/training', label: 'Training' },
   { href: '/inspection-framework', label: 'Inspection Framework' },

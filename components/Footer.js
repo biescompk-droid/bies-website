@@ -33,6 +33,7 @@ export default function Footer() {
           <div>
             <h4>Explore</h4>
             <Link href="/admission">Admission</Link>
+            <Link href="/pu-programs">University Programs (PU)</Link>
             <Link href="/faculty">Our Faculty</Link>
             <Link href="/standards-guidelines">Standards &amp; Guidelines</Link>
             <Link href="/training">Montessori Training</Link>
